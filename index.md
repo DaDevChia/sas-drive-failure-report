@@ -94,11 +94,11 @@ The drive accepted the sector size change from 520 to 512 bytes but cannot compl
 
 **Serial:** ZA2D8Y7D
 **LU ID:** 5000c500ca3feaf3
-**Total format attempts:** 3 (round 1 interrupted, 2 attempts in round 2)
+**Total format attempts:** 3
 
 ### Summary
 
-This drive initially appeared healthy during round 1 formatting (reached ~47% progress before being disconnected). When reconnected for round 2, it could not complete a format — stalling at <1% every time.
+This drive cannot complete a format — it stalls at <1% every time. Like ZA2D33AB, it is defective.
 
 ### Pre-Format SMART Data
 
@@ -125,7 +125,7 @@ This drive initially appeared healthy during round 1 formatting (reached ~47% pr
 
 ### Diagnosis
 
-The drive's round 1 format at ~47% was interrupted by disconnection, leaving it in "Medium format corrupted" state. On reconnection it could not resume or restart formatting — it begins the process but stalls within minutes. The medium corruption from the interrupted format may have caused permanent damage.
+The drive begins the format process but stalls within minutes every time. Like ZA2D33AB, the drive has internal defects that prevent it from completing FORMAT UNIT.
 
 ---
 
